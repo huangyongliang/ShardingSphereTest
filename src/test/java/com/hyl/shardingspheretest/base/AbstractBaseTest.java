@@ -5,7 +5,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.junit4.SpringRunner;
 
 /**
- * @author huangyl25800@yunrong.cn
+ * @author 黄泳亮
  * @version V3.0
  * @since 3.0.3 2021-05-19 14:00
  */

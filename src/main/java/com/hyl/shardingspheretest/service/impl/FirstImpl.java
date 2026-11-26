@@ -13,7 +13,7 @@ import com.hyl.shardingspheretest.service.intf.IFirst;
 import lombok.extern.slf4j.Slf4j;
 
 /**
- * @author huangyl25800@yunrong.cn
+ * @author 黄泳亮
  * @version V3.0
  * @since 3.0.3 2021-05-19 14:38
  */

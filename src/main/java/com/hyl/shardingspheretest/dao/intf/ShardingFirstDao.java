@@ -3,7 +3,7 @@ package com.hyl.shardingspheretest.dao.intf;
 import com.hyl.shardingspheretest.dao.model.ShardingFirstDo;
 
 /**
- * @author huangyl25800@yunrong.cn
+ * @author 黄泳亮
  * @version V3.0
  * @since 3.0.3 2021-05-19 13:53
  */

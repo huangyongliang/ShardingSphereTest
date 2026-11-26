@@ -25,7 +25,7 @@ import com.alibaba.druid.support.http.WebStatFilter;
 import lombok.extern.slf4j.Slf4j;
 
 /**
- * @author huangyl25800@yunrong.cn
+ * @author 黄泳亮
  * @version V3.0
  * @since 3.0.3 2021-05-19 16:03
  */
